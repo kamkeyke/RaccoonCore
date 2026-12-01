@@ -3,14 +3,16 @@ package net.kamkeyke.raccooncore.util;
 import net.kamkeyke.raccooncore.misc.scheduler.ServerTaskScheduler;
 
 /**
- * @deprecated Use {@link ServerTaskScheduler}
- * instead. This class will be removed in RaccoonCore 3.0.0.
+ * @deprecated Use {@link ServerTaskScheduler} instead.
+ * This class will be removed in RaccoonCore 3.0.0.
  *
  * <p>This class is kept for backwards compatibility and will be removed in a
  * future major version of RaccoonCore.</p>
  *
  * <p>All methods in this class delegate directly to the new
  * {@link ServerTaskScheduler} implementation.</p>
+ *
+ * @since 1.0.0
  */
 @Deprecated(since = "2.6.0", forRemoval = true)
 public final class ServerScheduler {

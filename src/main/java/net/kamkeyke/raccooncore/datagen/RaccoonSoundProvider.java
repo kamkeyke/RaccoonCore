@@ -63,6 +63,8 @@ import java.util.concurrent.CompletableFuture;
  * All referenced sound files must still exist under
  * {@code assets/<modid>/sounds/}.
  * Missing sound files will result in silent or broken sounds in-game.
+ *
+ * @since 2.6.0
  */
 public abstract class RaccoonSoundProvider implements DataProvider {
     protected final PackOutput output;

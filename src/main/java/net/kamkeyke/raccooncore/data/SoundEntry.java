@@ -1,5 +1,8 @@
 package net.kamkeyke.raccooncore.data;
 
+/**
+ * @since 2.5.0
+ */
 public record SoundEntry(String soundName, String basePathAndName, int variations, String[] customPathsAndNames) {
     public static SoundEntry single(String soundName, String basePathAndName){
         return varied(soundName, basePathAndName, 0);

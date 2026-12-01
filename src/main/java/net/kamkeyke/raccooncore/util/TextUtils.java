@@ -11,6 +11,8 @@ import java.util.List;
  * <p>
  * This class centralizes common text formatting logic used across commands,
  * messages and UI-related things.
+ *
+ * @since 2.1.0
  */
 public class TextUtils {
 

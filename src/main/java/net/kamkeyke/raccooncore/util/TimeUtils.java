@@ -7,6 +7,8 @@ import java.util.regex.Pattern;
  * Small utility class for time-related calculations and formatting within the Minecraft environment.
  * <p>
  * This class provides methods to convert game ticks into human-readable strings.
+ *
+ * @since 1.0.0
  */
 public class TimeUtils {
     private static final Pattern DURATION_PATTERN = Pattern.compile("(\\d+)\\s*([dhms])");

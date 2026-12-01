@@ -16,6 +16,8 @@ import java.util.Map;
 /**
  * Base provider that allows registering multiple player capabilities
  * without boilerplate duplication.
+ *
+ * @since 2.3.0
  */
 public abstract class RaccoonCapabilityProvider implements ICapabilitySerializable<CompoundTag> {
     private final Map<Capability<?>, LazyOptional<?>> capabilityMap = new HashMap<>();

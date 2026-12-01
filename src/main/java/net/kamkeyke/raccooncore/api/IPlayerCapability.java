@@ -5,7 +5,9 @@ import net.minecraft.nbt.CompoundTag;
 /**
  * Base contract for player capabilities.
  *
- * @param <T> self type
+ * @param <T> self type.
+ *
+ * @since 2.3.0
  */
 public interface IPlayerCapability<T> {
 

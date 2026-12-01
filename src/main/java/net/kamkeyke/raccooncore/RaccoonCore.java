@@ -26,7 +26,6 @@ import org.slf4j.Logger;
  * <li><b>Utilities:</b> Time formatting and tick conversion tools.</li>
  * </ul>
  * @author kamkeyke
- * @since 1.20.1
  */
 @Mod(RaccoonCore.MODID)
 public class RaccoonCore

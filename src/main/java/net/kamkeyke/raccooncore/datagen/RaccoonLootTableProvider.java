@@ -9,6 +9,9 @@ import java.util.List;
 import java.util.Set;
 import java.util.function.Supplier;
 
+/**
+ * @since 1.0.0
+ */
 public class RaccoonLootTableProvider {
     public static LootTableProvider createBlockOnly(PackOutput output, Supplier<LootTableSubProvider> provider) {
         return new LootTableProvider(output, Set.of(), List.of(

@@ -9,6 +9,8 @@ import net.minecraftforge.event.entity.player.PlayerEvent;
  * Utility methods for player capability handling.
  * <p>
  * Yes, there's only one method, I know...
+ *
+ * @since 2.3.0
  */
 public class PlayerCapabilityUtils {
 

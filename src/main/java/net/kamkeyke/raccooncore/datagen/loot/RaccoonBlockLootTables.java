@@ -17,6 +17,9 @@ import net.minecraftforge.registries.RegistryObject;
 
 import java.util.Set;
 
+/**
+ * @since 1.0.0
+ */
 public abstract class RaccoonBlockLootTables extends BlockLootSubProvider {
     protected RaccoonBlockLootTables(Set<Item> pExplosionResistant, FeatureFlagSet pEnabledFeatures) {
         super(pExplosionResistant, pEnabledFeatures);

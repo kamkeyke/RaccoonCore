@@ -19,6 +19,9 @@ import java.util.Optional;
 import java.util.UUID;
 import java.util.function.Consumer;
 
+/**
+ * @since 2.6.0
+ */
 public class UuidCommand {
     private UuidCommand() {}
 

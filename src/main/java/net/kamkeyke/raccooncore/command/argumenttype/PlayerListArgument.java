@@ -26,6 +26,8 @@ import java.util.concurrent.CompletableFuture;
  * or at the start of the list.
  *
  * @see ArgumentType
+ *
+ * @since 1.0.0
  */
 public class PlayerListArgument implements ArgumentType<List<String>> {
     public static PlayerListArgument players(){

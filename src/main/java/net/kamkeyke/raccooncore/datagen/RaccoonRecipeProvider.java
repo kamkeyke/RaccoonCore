@@ -14,6 +14,9 @@ import net.minecraftforge.common.crafting.conditions.IConditionBuilder;
 import java.util.List;
 import java.util.function.Consumer;
 
+/**
+ * @since 1.0.0
+ */
 public abstract class RaccoonRecipeProvider extends RecipeProvider implements IConditionBuilder {
     protected final String modid;
 

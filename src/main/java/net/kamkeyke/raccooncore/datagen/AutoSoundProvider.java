@@ -42,6 +42,8 @@ import java.util.List;
  * All referenced sound files must still exist under
  * {@code assets/<modid>/sounds/}.
  * Missing sound files will result in silent or broken sounds in-game.
+ *
+ * @since 2.6.0
  */
 public abstract class AutoSoundProvider extends RaccoonSoundProvider{
     protected AutoSoundProvider(PackOutput output, String modid) {

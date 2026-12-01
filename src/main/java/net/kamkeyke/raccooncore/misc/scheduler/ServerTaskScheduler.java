@@ -12,9 +12,12 @@ import java.util.List;
  * <p>This utility allows developers to defer task execution for a specific number
  * of game ticks. It runs exclusively on the server's main thread, making it safe
  * for world, entity, and block manipulations.
+ *
  * <p><strong>Implementation Note:</strong> This scheduler is automatically managed
  * by the {@code RaccoonCore}. Never manually call {@link #tick()}
  * if this mod is active, as it is already called by the mod in the {@link TickEvent.ServerTickEvent}.
+ *
+ * @since 2.6.0
  */
 public class ServerTaskScheduler {
     /**

@@ -9,6 +9,9 @@ import net.minecraftforge.common.data.ExistingFileHelper;
 import net.minecraftforge.registries.ForgeRegistries;
 import net.minecraftforge.registries.RegistryObject;
 
+/**
+ * @since 1.0.0
+ */
 public abstract class RaccoonBlockStateProvider extends BlockStateProvider {
     protected final String modid;
 

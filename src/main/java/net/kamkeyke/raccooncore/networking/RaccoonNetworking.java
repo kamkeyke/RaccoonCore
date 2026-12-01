@@ -12,6 +12,9 @@ import net.minecraftforge.network.simple.SimpleChannel;
 import java.util.function.BiConsumer;
 import java.util.function.Supplier;
 
+/**
+ * @since 1.0.0
+ */
 public class RaccoonNetworking {
     private int packetId = 0;
     private final SimpleChannel channel;

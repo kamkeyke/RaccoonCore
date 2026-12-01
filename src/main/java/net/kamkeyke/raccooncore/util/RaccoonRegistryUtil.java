@@ -14,6 +14,9 @@ import java.util.Set;
 import java.util.function.Supplier;
 import java.util.stream.Collectors;
 
+/**
+ * @since 2.2.0
+ */
 public class RaccoonRegistryUtil {
 
     public static class Blocks{

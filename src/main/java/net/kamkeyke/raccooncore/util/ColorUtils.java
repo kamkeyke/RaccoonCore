@@ -21,6 +21,8 @@ import java.util.Optional;
  * Also resolves a {@link DyeColor} from colored block-item variants (wool,
  * terracotta, concrete, ...) and mixes dyes together the same way vanilla does
  * for leather armor.
+ *
+ * @since 2.6.0
  */
 public class ColorUtils {
     private static final Map<DyeColor, Item> WOOL_BY_COLOR = new EnumMap<>(DyeColor.class);
